@@ -1,0 +1,6 @@
+- id: mcpsecretgate
+  name: MCP secret gate
+  description: Blocks literal API keys in MCP / agent config files.
+  entry: python3 mcpsecretgate.py scan --staged --strict
+  language: system
+  pass_filenames: false

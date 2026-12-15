@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "fetch-server"],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+        "SERVICE_TOKEN": "aB3dE5gH7jK9mN1pQ2rS4t"
+      }
+    }
+  }
+}
